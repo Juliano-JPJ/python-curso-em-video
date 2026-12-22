@@ -1,2 +1,3 @@
-nome = input('Digite seu nome: ')
-print('É um grande prazer te conhecer ', nome)
+# DESAFIO 001 - Crie um programa que escreva "Olá, Mundo!" na tela.
+
+print('Olá, Mundo!')
