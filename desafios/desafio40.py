@@ -1,0 +1,19 @@
+#DESAFIO 40 - Crie um programa que leia duas notas de um aluno e calcule sua média, mostrando uma mensagem
+# no final, de acordo com a média atingida:
+# Média abaixo de 5.0: REPROVADO
+# Média entre 5.0 e 6.9: RECUPERAÇÃO
+# Média 7.0 ou superior: APROVADO
+
+n1 = float(input('Digite a primeira nota: '))
+n2 = float(input('Digite a segunda nota: '))
+media = (n1 + n2) / 2
+
+if n1 < 0 or n1 > 10 or n2 < 0 or n2 > 10:
+    print('ERRO! Digite uma nota válida')
+else:
+    if media < 5:
+        print('REPROVADO! Sua média foi {}'.format(media))
+    elif media <= 6.9:
+        print('RECUPERAÇÃO! Sua média foi {}'.format(media))
+    else:
+        print('APROVADO! Sua média foi {}'.format(media))
