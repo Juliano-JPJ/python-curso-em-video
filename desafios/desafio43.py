@@ -12,7 +12,7 @@ if peso <= 0 or altura <= 0:
     print('ERRO! Digite valores válidos')
 else:
     imc = peso / (altura ** 2)
-    print('Seu IMC é {:.2f}'.format(imc))
+    print('Seu IMC é {:.1f}'.format(imc))
     if imc < 18.5:
         print('Status: Abaixo do Peso')
     elif imc < 25:

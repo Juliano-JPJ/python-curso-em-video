@@ -12,8 +12,8 @@ if n1 < 0 or n1 > 10 or n2 < 0 or n2 > 10:
     print('ERRO! Digite uma nota válida')
 else:
     if media < 5:
-        print('REPROVADO! Sua média foi {}'.format(media))
+        print('REPROVADO! Sua média foi {:.1f}'.format(media))
     elif media <= 6.9:
-        print('RECUPERAÇÃO! Sua média foi {}'.format(media))
+        print('RECUPERAÇÃO! Sua média foi {:.1f}'.format(media))
     else:
-        print('APROVADO! Sua média foi {}'.format(media))
+        print('APROVADO! Sua média foi {:.1f}'.format(media))

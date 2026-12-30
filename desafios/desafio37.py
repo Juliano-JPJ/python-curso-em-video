@@ -8,13 +8,13 @@ numero = int(input('Digite um número inteiro: '))
 escolha = int(input('Escolha uma base de conversão, digite 1 para BINÁRIO, 2 para OCTAL ou 3 para HEXADECIMAL: '))
 if escolha == 1:
     conversao = 'binária'
-    resultado = bin(numero)
+    resultado = bin(numero)[2:]
 elif escolha == 2:
     conversao = 'octal'
-    resultado = oct(numero)
+    resultado = oct(numero)[2:]
 elif escolha == 3:
     conversao = 'hexadecimal'
-    resultado = hex(numero)
+    resultado = hex(numero)[2:]
 else:
     conversao = ''
     resultado = ''
