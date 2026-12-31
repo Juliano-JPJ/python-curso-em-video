@@ -1,4 +1,4 @@
-#DESAFIO 51 - Desenvolva um programa que leia o primeiro termo e a razão de uma Progressão Aritmético.
+#DESAFIO 51 - Desenvolva um programa que leia o primeiro termo e a razão de uma Progressão Aritmética.
 # No final, mostre os 10 primeiros termos dessa progressão
 
 n = int(input('Digite um número: '))
