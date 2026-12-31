@@ -4,15 +4,16 @@
 
 
 n = int(input('Digite um número: '))
+cont = n
 fatorial = 1
 
 print('{}! ='.format(n), end='')
-while n != 0:
-    if n != 1:
-        print(' {} x'.format(n), end='')
+while cont != 0:
+    if cont != 1:
+        print(' {} x'.format(cont), end='')
 
     else:
-        print(' {} = '.format(n), end='')
-    fatorial *= n
-    n -= 1
+        print(' {} = '.format(cont), end='')
+    fatorial *= cont
+    cont -= 1
 print(fatorial)

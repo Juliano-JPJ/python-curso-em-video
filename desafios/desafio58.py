@@ -8,7 +8,11 @@ numeroUsuario = int(input('Digite um número de 0 a 10: '))
 tentativas = 1
 
 while numeroUsuario != numeroComputador:
-    print('Errou! Tente novamente')
+    if numeroUsuario < numeroComputador:
+        print('O número que estou pensando é maior! Tente novamente')
+    else:
+        print('O número que estou pensando é menor! Tente novamente')
     numeroUsuario = int(input('Digite um número de 0 a 10: '))
     tentativas += 1
+
 print('Parábens, você acertou! O número era {} e você precisou de {} tentativas'.format(numeroComputador, tentativas))
